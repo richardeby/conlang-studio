@@ -1,0 +1,237 @@
+{
+  "format": "glyph-pad",
+  "version": 1,
+  "glyphs": [
+    {
+      "glyph": {
+        "id": "fixture-curved-multi",
+        "name": "curved-multi",
+        "colour": "#f1f1f5",
+        "strokes": [
+          {
+            "points": [
+              {
+                "x": 100,
+                "y": 150
+              },
+              {
+                "x": 350,
+                "y": 250
+              }
+            ],
+            "source": [
+              {
+                "x": 100,
+                "y": 150
+              },
+              {
+                "x": 350,
+                "y": 250
+              }
+            ],
+            "segments": [
+              {
+                "type": "cubic",
+                "start": {
+                  "x": 110,
+                  "y": 160,
+                  "widthFactor": 1
+                },
+                "end": {
+                  "x": 350,
+                  "y": 250,
+                  "widthFactor": 1
+                },
+                "c1": {
+                  "x": 110,
+                  "y": 360
+                },
+                "c2": {
+                  "x": 350,
+                  "y": 50
+                }
+              }
+            ],
+            "closed": false,
+            "corners": [],
+            "width": {
+              "baseWidth": 8,
+              "preset": "Even",
+              "cap": "round"
+            },
+            "knots": [
+              {
+                "x": 110,
+                "y": 160,
+                "widthFactor": 1
+              },
+              {
+                "x": 350,
+                "y": 250,
+                "widthFactor": 1
+              }
+            ]
+          },
+          {
+            "points": [
+              {
+                "x": 200,
+                "y": 350
+              },
+              {
+                "x": 350,
+                "y": 350
+              }
+            ],
+            "source": [
+              {
+                "x": 200,
+                "y": 350
+              },
+              {
+                "x": 350,
+                "y": 350
+              }
+            ],
+            "segments": [
+              {
+                "type": "line",
+                "start": {
+                  "x": 200,
+                  "y": 350
+                },
+                "end": {
+                  "x": 350,
+                  "y": 350
+                }
+              }
+            ],
+            "closed": false,
+            "corners": [],
+            "width": {
+              "baseWidth": 8,
+              "preset": "Even",
+              "cap": "round"
+            }
+          }
+        ]
+      },
+      "past": [
+        {
+          "id": "fixture-curved-multi",
+          "name": "curved-multi",
+          "colour": "#f1f1f5",
+          "strokes": [
+            {
+              "points": [
+                {
+                  "x": 100,
+                  "y": 150
+                },
+                {
+                  "x": 350,
+                  "y": 250
+                }
+              ],
+              "source": [
+                {
+                  "x": 100,
+                  "y": 150
+                },
+                {
+                  "x": 350,
+                  "y": 250
+                }
+              ],
+              "segments": [
+                {
+                  "type": "cubic",
+                  "start": {
+                    "x": 100,
+                    "y": 150
+                  },
+                  "end": {
+                    "x": 350,
+                    "y": 250
+                  },
+                  "c1": {
+                    "x": 100,
+                    "y": 350
+                  },
+                  "c2": {
+                    "x": 350,
+                    "y": 50
+                  }
+                }
+              ],
+              "closed": false,
+              "corners": [],
+              "width": {
+                "baseWidth": 8,
+                "preset": "Even",
+                "cap": "round"
+              },
+              "knots": [
+                {
+                  "x": 100,
+                  "y": 150,
+                  "widthFactor": 1
+                },
+                {
+                  "x": 350,
+                  "y": 250,
+                  "widthFactor": 1
+                }
+              ]
+            },
+            {
+              "points": [
+                {
+                  "x": 200,
+                  "y": 350
+                },
+                {
+                  "x": 350,
+                  "y": 350
+                }
+              ],
+              "source": [
+                {
+                  "x": 200,
+                  "y": 350
+                },
+                {
+                  "x": 350,
+                  "y": 350
+                }
+              ],
+              "segments": [
+                {
+                  "type": "line",
+                  "start": {
+                    "x": 200,
+                    "y": 350
+                  },
+                  "end": {
+                    "x": 350,
+                    "y": 350
+                  }
+                }
+              ],
+              "closed": false,
+              "corners": [],
+              "width": {
+                "baseWidth": 8,
+                "preset": "Even",
+                "cap": "round"
+              }
+            }
+          ]
+        }
+      ],
+      "future": [],
+      "draft": null,
+      "updatedAt": 0
+    }
+  ]
+}

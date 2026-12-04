@@ -1,0 +1,125 @@
+{
+  "format": "glyph-pad",
+  "version": 1,
+  "glyphs": [
+    {
+      "glyph": {
+        "id": "fixture-tiny",
+        "name": "tiny",
+        "colour": "#f1f1f5",
+        "strokes": [
+          {
+            "points": [
+              {
+                "x": 200,
+                "y": 200
+              },
+              {
+                "x": 202,
+                "y": 201
+              }
+            ],
+            "source": [
+              {
+                "x": 200,
+                "y": 200
+              },
+              {
+                "x": 202,
+                "y": 201
+              }
+            ],
+            "segments": [
+              {
+                "type": "line",
+                "start": {
+                  "x": 210,
+                  "y": 210,
+                  "widthFactor": 1
+                },
+                "end": {
+                  "x": 202,
+                  "y": 201,
+                  "widthFactor": 1
+                }
+              }
+            ],
+            "closed": false,
+            "corners": [],
+            "width": {
+              "baseWidth": 8,
+              "preset": "Even",
+              "cap": "round"
+            },
+            "knots": [
+              {
+                "x": 210,
+                "y": 210,
+                "widthFactor": 1
+              },
+              {
+                "x": 202,
+                "y": 201,
+                "widthFactor": 1
+              }
+            ]
+          }
+        ]
+      },
+      "past": [
+        {
+          "id": "fixture-tiny",
+          "name": "tiny",
+          "colour": "#f1f1f5",
+          "strokes": [
+            {
+              "points": [
+                {
+                  "x": 200,
+                  "y": 200
+                },
+                {
+                  "x": 202,
+                  "y": 201
+                }
+              ],
+              "source": [
+                {
+                  "x": 200,
+                  "y": 200
+                },
+                {
+                  "x": 202,
+                  "y": 201
+                }
+              ],
+              "segments": [
+                {
+                  "type": "line",
+                  "start": {
+                    "x": 200,
+                    "y": 200
+                  },
+                  "end": {
+                    "x": 202,
+                    "y": 201
+                  }
+                }
+              ],
+              "closed": false,
+              "corners": [],
+              "width": {
+                "baseWidth": 8,
+                "preset": "Even",
+                "cap": "round"
+              }
+            }
+          ]
+        }
+      ],
+      "future": [],
+      "draft": null,
+      "updatedAt": 0
+    }
+  ]
+}

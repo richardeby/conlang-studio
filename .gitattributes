@@ -1,0 +1,3 @@
+# LF everywhere, on every system: the engine tests compare SVG output with the reference files byte for byte.
+* text=auto eol=lf
+*.png binary

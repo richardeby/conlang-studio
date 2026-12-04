@@ -1,0 +1,99 @@
+{
+  "format": "glyph-pad",
+  "version": 1,
+  "glyphs": [
+    {
+      "glyph": {
+        "id": "fixture-crossing",
+        "name": "crossing",
+        "colour": "#f1f1f5",
+        "strokes": [
+          {
+            "points": [
+              {
+                "x": 100,
+                "y": 100
+              },
+              {
+                "x": 350,
+                "y": 350
+              },
+              {
+                "x": 100,
+                "y": 350
+              },
+              {
+                "x": 350,
+                "y": 100
+              }
+            ],
+            "source": [
+              {
+                "x": 100,
+                "y": 100
+              },
+              {
+                "x": 350,
+                "y": 350
+              },
+              {
+                "x": 100,
+                "y": 350
+              },
+              {
+                "x": 350,
+                "y": 100
+              }
+            ],
+            "segments": [
+              {
+                "type": "line",
+                "start": {
+                  "x": 100,
+                  "y": 100
+                },
+                "end": {
+                  "x": 350,
+                  "y": 350
+                }
+              },
+              {
+                "type": "line",
+                "start": {
+                  "x": 350,
+                  "y": 350
+                },
+                "end": {
+                  "x": 100,
+                  "y": 350
+                }
+              },
+              {
+                "type": "line",
+                "start": {
+                  "x": 100,
+                  "y": 350
+                },
+                "end": {
+                  "x": 350,
+                  "y": 100
+                }
+              }
+            ],
+            "closed": false,
+            "corners": [],
+            "width": {
+              "baseWidth": 8,
+              "preset": "Even",
+              "cap": "round"
+            }
+          }
+        ]
+      },
+      "past": [],
+      "future": [],
+      "draft": null,
+      "updatedAt": 0
+    }
+  ]
+}

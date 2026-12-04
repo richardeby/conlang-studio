@@ -1,0 +1,42 @@
+{
+  "name": "conlang-studio",
+  "private": true,
+  "version": "0.1.0",
+  "license": "Unlicense",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "build:public": "tsc --noEmit && vite build --mode public",
+    "build:public:help": "tsc --noEmit && vite build --mode public-help",
+    "smoke:public": "python -I tools/smoke-public.py",
+    "preview": "vite preview --host 0.0.0.0",
+    "start": "node server.mjs",
+    "icons": "node tools/make-icons.mjs",
+    "verify": "node tools/verify-slice1.mjs && node tools/verify-slice2.mjs && node tools/verify-slice3.mjs && node tools/verify-slice4.mjs && node tools/verify-slice5.mjs",
+    "verify:pwa": "node tools/verify-pwa.mjs",
+    "test:sync": "node --test tools/sync-server.test.mjs",
+    "verify:sync": "vite build --outDir dist-test --emptyOutDir && node tools/verify-sync.mjs",
+    "test:glyph": "node --test \"tools/glyph-engine-tests/*.test.mjs\" tools/glyph-vector.test.mjs tools/glyph-arrange.test.mjs tools/glyph-cut.test.mjs tools/dictionary.test.mjs tools/libraries.test.mjs tools/font-export.test.mjs",
+    "verify:glyph": "node tools/verify-glyph-editor.mjs",
+    "verify:match": "node tools/verify-glyph-match.mjs",
+    "verify:update": "node tools/verify-update.mjs",
+    "verify:dictionary": "node tools/verify-dictionary.mjs",
+    "verify:libraries": "node tools/verify-libraries.mjs",
+    "test:font": "node --test tools/font-export.test.mjs",
+    "verify:font-typing": "node tools/verify-font-typing.mjs"
+  },
+  "dependencies": {
+    "opentype.js": "2.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "puppeteer-core": "^25.17.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}

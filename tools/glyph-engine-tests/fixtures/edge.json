@@ -1,0 +1,61 @@
+{
+  "format": "glyph-pad",
+  "version": 1,
+  "glyphs": [
+    {
+      "glyph": {
+        "id": "fixture-edge",
+        "name": "edge",
+        "colour": "#f1f1f5",
+        "strokes": [
+          {
+            "points": [
+              {
+                "x": 505,
+                "y": 200
+              },
+              {
+                "x": 400,
+                "y": 300
+              }
+            ],
+            "source": [
+              {
+                "x": 505,
+                "y": 200
+              },
+              {
+                "x": 400,
+                "y": 300
+              }
+            ],
+            "segments": [
+              {
+                "type": "line",
+                "start": {
+                  "x": 505,
+                  "y": 200
+                },
+                "end": {
+                  "x": 400,
+                  "y": 300
+                }
+              }
+            ],
+            "closed": false,
+            "corners": [],
+            "width": {
+              "baseWidth": 8,
+              "preset": "Even",
+              "cap": "round"
+            }
+          }
+        ]
+      },
+      "past": [],
+      "future": [],
+      "draft": null,
+      "updatedAt": 0
+    }
+  ]
+}

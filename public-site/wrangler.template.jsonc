@@ -1,0 +1,27 @@
+// The public copy's Worker (conlang.thecodingrecruiter.com). To deploy: run `npm run build:public:help`, copy this
+// file to wrangler.jsonc beside it (gitignored), then run `wrangler deploy --config public-site/wrangler.jsonc`.
+// Nothing in it is secret: the copy step is there so a stray `wrangler deploy` never finds a config by itself.
+{
+  "name": "conlang-studio-public",
+  "compatibility_date": "2026-11-01",
+
+  // Static files only: there is no Worker code ("main"), so nothing runs per request. Every answer comes from
+  // dist-public/ (npm run build:public), with the headers in dist-public/_headers, the CSP among them.
+  // "/" serves index.html; any path that is not a file is a plain 404 (the app has no other pages).
+  "assets": {
+    "directory": "../dist-public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+
+  // Its own subdomain of the site's zone, and nothing else: no workers.dev address and no preview URLs.
+  // Cloudflare makes the hostname's DNS record and certificate itself.
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "conlang.thecodingrecruiter.com", "custom_domain": true }
+  ],
+
+  // Workers Logs would keep request details at Cloudflare. Off.
+  "observability": { "enabled": false }
+}

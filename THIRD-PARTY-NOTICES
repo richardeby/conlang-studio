@@ -1,0 +1,76 @@
+THIRD-PARTY NOTICES
+
+ConLang Studio's own code and docs are released under the Unlicense (see
+LICENSE). This repo holds no code by others: npm installs the packages below
+from package.json, and a build copies the parts the app uses into its output.
+Each package keeps its own license.
+
+
+1. Software in the built app
+----------------------------
+The public build writes the full license texts of these packages into
+licenses.txt beside the app (public-site/plugin.ts makes it), and the app's
+About panel links to it.
+
+opentype.js 2.0.0
+  Copyright (c) 2020 Frederik De Bleser
+  License:   MIT
+  Used for:  writing the fonts (src/font/build.ts)
+
+tiny-inflate 1.0.3
+  Copyright (c) 2015-present Devon Govett
+  License:   MIT
+  Used for:  nothing directly: it is copied inside opentype.js's own build
+
+React 18.3.1, React DOM 18.3.1 and scheduler 0.23.2
+  Copyright (c) Facebook, Inc. and its affiliates.
+  License:   MIT
+  Used for:  the screens
+
+Vite 5.4.21 (its small module-loading helper)
+  Copyright (c) 2019-present, VoidZero Inc. and Vite contributors
+  License:   MIT
+  Used for:  loading the font screen's code when it first opens
+
+The MIT License, as each of these packages ships it with its own copyright
+line above:
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
+
+
+2. The drawing engine (src/glyph/engine/), not third-party
+----------------------------------------------------------
+The .mjs files in src/glyph/engine/ are the drawing engine of Glyph Pad, an
+earlier drawing app by the same author, copied in unchanged, and
+tools/glyph-engine-tests/ holds that engine's own tests. This is the
+author's own code, released under the Unlicense with the rest of this repo.
+
+
+3. Tools for building and testing
+---------------------------------
+TypeScript, Vite, @vitejs/plugin-react, puppeteer-core and the @types
+packages are development tools that npm installs. None of their code is in
+the built app apart from the Vite helper listed above, and each keeps its own
+license (see node_modules/<package>/ after npm install). The smoke test uses
+Playwright for Python, which is installed separately.
+
+
+No fonts, icon sets or images by others are bundled. The app's icons are drawn
+in its own code (src/components/icons.tsx and tools/make-icons.mjs), and its
+text uses the fonts installed on the device.

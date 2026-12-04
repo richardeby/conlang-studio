@@ -1,0 +1,111 @@
+/* ============================================================
+   ConLang Studio — design tokens
+   ============================================================ */
+
+:root {
+  --bg: #0a0a0d;
+  --surface: #0c0c10;
+  --panel: #111115;
+  --panel-2: #17171c;
+  --panel-3: #1c1c22;
+  --line: #26262d;
+  --line-soft: #1c1c22;
+  --text: #f1f1f5;
+  --text-2: #a2a2ae;
+  --text-3: #6b6b77;
+  --accent: #7c5cff;
+  --accent-hi: #9078ff;
+  --accent-dim: rgba(124, 92, 255, 0.15);
+  --accent-line: rgba(124, 92, 255, 0.5);
+  --warm: #f0b64a;
+  --green: #4ade80;
+  --blue: #5b9dff;
+  --danger: #ff6b6b;
+
+  --rail: 268px;
+  --insp: 288px;
+  --topbar: 58px;
+  --r-card: 12px;
+  --r-tile: 11px;
+
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, monospace;
+
+  --sab: env(safe-area-inset-bottom, 0px);
+  --sat: env(safe-area-inset-top, 0px);
+  --sal: env(safe-area-inset-left, 0px);
+  --sar: env(safe-area-inset-right, 0px);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+  background: none;
+  padding: 0;
+}
+
+input,
+textarea {
+  background: none;
+  border: 0;
+  outline: none;
+}
+
+::selection {
+  background: rgba(124, 92, 255, 0.35);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #2c2c34;
+  border-radius: 99px;
+  border: 2px solid var(--panel);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3a3a44;
+}

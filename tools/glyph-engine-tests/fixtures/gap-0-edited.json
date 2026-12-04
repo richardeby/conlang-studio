@@ -1,0 +1,215 @@
+{
+  "format": "glyph-pad",
+  "version": 1,
+  "glyphs": [
+    {
+      "glyph": {
+        "id": "fixture-gap-0",
+        "name": "gap-0",
+        "colour": "#f1f1f5",
+        "strokes": [
+          {
+            "points": [
+              {
+                "x": 100,
+                "y": 100
+              },
+              {
+                "x": 300,
+                "y": 100
+              },
+              {
+                "x": 250,
+                "y": 300
+              },
+              {
+                "x": 100,
+                "y": 100
+              }
+            ],
+            "source": [
+              {
+                "x": 100,
+                "y": 100
+              },
+              {
+                "x": 300,
+                "y": 100
+              },
+              {
+                "x": 250,
+                "y": 300
+              },
+              {
+                "x": 100,
+                "y": 100
+              }
+            ],
+            "segments": [
+              {
+                "type": "line",
+                "start": {
+                  "x": 110,
+                  "y": 110,
+                  "widthFactor": 1
+                },
+                "end": {
+                  "x": 300,
+                  "y": 100,
+                  "widthFactor": 1
+                }
+              },
+              {
+                "type": "line",
+                "start": {
+                  "x": 300,
+                  "y": 100,
+                  "widthFactor": 1
+                },
+                "end": {
+                  "x": 250,
+                  "y": 300,
+                  "widthFactor": 1
+                }
+              },
+              {
+                "type": "line",
+                "start": {
+                  "x": 250,
+                  "y": 300,
+                  "widthFactor": 1
+                },
+                "end": {
+                  "x": 100,
+                  "y": 100,
+                  "widthFactor": 1
+                }
+              }
+            ],
+            "closed": false,
+            "corners": [],
+            "width": {
+              "baseWidth": 8,
+              "preset": "Even",
+              "cap": "round"
+            },
+            "knots": [
+              {
+                "x": 110,
+                "y": 110,
+                "widthFactor": 1
+              },
+              {
+                "x": 300,
+                "y": 100,
+                "widthFactor": 1
+              },
+              {
+                "x": 250,
+                "y": 300,
+                "widthFactor": 1
+              },
+              {
+                "x": 100,
+                "y": 100,
+                "widthFactor": 1
+              }
+            ]
+          }
+        ]
+      },
+      "past": [
+        {
+          "id": "fixture-gap-0",
+          "name": "gap-0",
+          "colour": "#f1f1f5",
+          "strokes": [
+            {
+              "points": [
+                {
+                  "x": 100,
+                  "y": 100
+                },
+                {
+                  "x": 300,
+                  "y": 100
+                },
+                {
+                  "x": 250,
+                  "y": 300
+                },
+                {
+                  "x": 100,
+                  "y": 100
+                }
+              ],
+              "source": [
+                {
+                  "x": 100,
+                  "y": 100
+                },
+                {
+                  "x": 300,
+                  "y": 100
+                },
+                {
+                  "x": 250,
+                  "y": 300
+                },
+                {
+                  "x": 100,
+                  "y": 100
+                }
+              ],
+              "segments": [
+                {
+                  "type": "line",
+                  "start": {
+                    "x": 100,
+                    "y": 100
+                  },
+                  "end": {
+                    "x": 300,
+                    "y": 100
+                  }
+                },
+                {
+                  "type": "line",
+                  "start": {
+                    "x": 300,
+                    "y": 100
+                  },
+                  "end": {
+                    "x": 250,
+                    "y": 300
+                  }
+                },
+                {
+                  "type": "line",
+                  "start": {
+                    "x": 250,
+                    "y": 300
+                  },
+                  "end": {
+                    "x": 100,
+                    "y": 100
+                  }
+                }
+              ],
+              "closed": false,
+              "corners": [],
+              "width": {
+                "baseWidth": 8,
+                "preset": "Even",
+                "cap": "round"
+              }
+            }
+          ]
+        }
+      ],
+      "future": [],
+      "draft": null,
+      "updatedAt": 0
+    }
+  ]
+}

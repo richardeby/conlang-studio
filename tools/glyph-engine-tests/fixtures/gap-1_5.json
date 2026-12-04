@@ -1,0 +1,99 @@
+{
+  "format": "glyph-pad",
+  "version": 1,
+  "glyphs": [
+    {
+      "glyph": {
+        "id": "fixture-gap-1_5",
+        "name": "gap-1_5",
+        "colour": "#f1f1f5",
+        "strokes": [
+          {
+            "points": [
+              {
+                "x": 100,
+                "y": 100
+              },
+              {
+                "x": 300,
+                "y": 100
+              },
+              {
+                "x": 250,
+                "y": 300
+              },
+              {
+                "x": 101.5,
+                "y": 100
+              }
+            ],
+            "source": [
+              {
+                "x": 100,
+                "y": 100
+              },
+              {
+                "x": 300,
+                "y": 100
+              },
+              {
+                "x": 250,
+                "y": 300
+              },
+              {
+                "x": 101.5,
+                "y": 100
+              }
+            ],
+            "segments": [
+              {
+                "type": "line",
+                "start": {
+                  "x": 100,
+                  "y": 100
+                },
+                "end": {
+                  "x": 300,
+                  "y": 100
+                }
+              },
+              {
+                "type": "line",
+                "start": {
+                  "x": 300,
+                  "y": 100
+                },
+                "end": {
+                  "x": 250,
+                  "y": 300
+                }
+              },
+              {
+                "type": "line",
+                "start": {
+                  "x": 250,
+                  "y": 300
+                },
+                "end": {
+                  "x": 101.5,
+                  "y": 100
+                }
+              }
+            ],
+            "closed": false,
+            "corners": [],
+            "width": {
+              "baseWidth": 8,
+              "preset": "Even",
+              "cap": "round"
+            }
+          }
+        ]
+      },
+      "past": [],
+      "future": [],
+      "draft": null,
+      "updatedAt": 0
+    }
+  ]
+}

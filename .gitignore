@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output: npm run build (dist/), the public builds (dist-public/), npm run verify:sync (dist-test/)
+dist/
+dist-public/
+dist-test/
+
+# Screenshots and downloads from the browser checks
+shots/
+
+# Cloudflare: wrangler's own folder, and the deploy copy of public-site/wrangler.template.jsonc
+.wrangler/
+public-site/wrangler.jsonc
+
+# Python and logs
+__pycache__/
+*.pyc
+*.log

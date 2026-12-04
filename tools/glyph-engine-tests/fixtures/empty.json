@@ -1,0 +1,18 @@
+{
+  "format": "glyph-pad",
+  "version": 1,
+  "glyphs": [
+    {
+      "glyph": {
+        "id": "fixture-empty",
+        "name": "empty",
+        "colour": "#f1f1f5",
+        "strokes": []
+      },
+      "past": [],
+      "future": [],
+      "draft": null,
+      "updatedAt": 0
+    }
+  ]
+}
